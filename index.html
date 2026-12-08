@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hamburger Button UI Upgrade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <h1>HAMBURGER BUTTON UI UPGRADE</h1>
+      <p>HTML | CSS | JS</p>
+    </header>
+
+    <section class="demo">
+      <h2>BASIC HAMBURGER BUTTON</h2>
+      <p class="subtitle">Simple Hover &amp; Click</p>
+      <div class="button-showcase basic-showcase">
+        <button class="basic-hamburger" id="basic-hamburger" type="button"
+          aria-label="Open menu" aria-expanded="false">
+          <span class="basic-line"></span>
+          <span class="basic-line"></span>
+          <span class="basic-line"></span>
+        </button>
+      </div>
+    </section>
+
+    <section class="demo premium-section">
+      <h2>PREMIUM HAMBURGER BUTTON</h2>
+      <p class="subtitle premium-subtitle">Animated Hover &amp; Click</p>
+      <div class="button-showcase premium-showcase">
+        <div class="button-preview">
+          <button class="premium-hamburger" id="premium-hamburger" type="button"
+            aria-label="Open menu" aria-expanded="false">
+            <span class="premium-line line-top"></span>
+            <span class="premium-line line-middle"></span>
+            <span class="premium-line line-bottom"></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="code-grid" aria-label="Visible code snippets from the video">
+      <div class="code-window">
+        <div class="window-head"><span></span><span></span><span></span><b>HTML</b></div>
+        <pre><code>&lt;section class="hamburger-section premium-section"&gt;
+  &lt;div class="button-showcase"&gt;
+    &lt;div class="button-preview"&gt;
+      &lt;button class="premium-hamburger"
+        aria-label="Open menu"
+        aria-expanded="false"&gt;
+        &lt;span class="premium-line line-top"&gt;&lt;/span&gt;
+        &lt;span class="premium-line line-middle"&gt;&lt;/span&gt;
+        &lt;span class="premium-line line-bottom"&gt;&lt;/span&gt;
+      &lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/section&gt;</code></pre>
+      </div>
+      <div class="code-window">
+        <div class="window-head"><span></span><span></span><span></span><b>CSS</b></div>
+        <pre><code><em>.premium-line</em> {
+  background: linear-gradient(90deg,
+    #7555f5, #a13de9);
+  transition: all 0.3s ease;
+}
+
+<em>.premium-hamburger.active .line-top</em> {
+  width: 25px;
+  transform: translate(9px, -7px) rotate(45deg);
+}
+
+<em>.premium-hamburger.active .line-bottom</em> {
+  width: 25px;
+  transform: translate(9px, 8px) rotate(-45deg);
+}</code></pre>
+      </div>
+      <div class="code-window code-extra">
+        <div class="window-head"><span></span><span></span><span></span><b>HTML</b></div>
+        <pre><code>&lt;button class="premium-hamburger"&gt;
+  &lt;span class="premium-line line-top"&gt;&lt;/span&gt;
+  &lt;span class="premium-line line-middle"&gt;&lt;/span&gt;
+  &lt;span class="premium-line line-bottom"&gt;&lt;/span&gt;
+&lt;/button&gt;</code></pre>
+      </div>
+      <div class="code-window code-extra">
+        <div class="window-head"><span></span><span></span><span></span><b>CSS</b></div>
+        <pre><code><em>.premium-hamburger</em> {
+  width: 60px;
+  height: 60px;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 8px 25px #7555f526;
+}
+
+<em>.premium-hamburger:hover</em> {
+  transform: translateY(-2px);
+}</code></pre>
+      </div>
+    </section>
+
+    <footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+    <p class="status" id="status" aria-live="polite">Click either button to toggle its menu icon.</p>
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>
